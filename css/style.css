@@ -26,7 +26,7 @@ h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.02;letter-spacin
 .top__nav a:not(.top__cta)::after{content:"";position:absolute;left:0;bottom:0;width:100%;height:1px;background:var(--brass);transform:scaleX(0);transform-origin:right;transition:transform .5s var(--out)}
 .top__nav a:not(.top__cta):hover{color:var(--iv)}
 .top__nav a:not(.top__cta):hover::after{transform:scaleX(1);transform-origin:left}
-.top__cta{border:1px solid var(--brass);color:var(--brass2);padding:.65rem 1.2rem;transition:background .4s,color .4s}
+.top__cta{border:0;color:var(--brass2);padding:.65rem 1.2rem;transition:background .4s,color .4s}
 .top__cta:hover{background:var(--brass);color:var(--bg)}
 
 /* one continuous page: text on the left, image dissolving into the page on the right */
