@@ -168,9 +168,10 @@
   }
   function size() {
     const r = cv.getBoundingClientRect(); if (!r.width) return;
-    dpr = Math.min(devicePixelRatio || 1, innerWidth < 900 ? 1.5 : 2);
+    dpr = Math.min(Math.max(devicePixelRatio || 1, 1.5), innerWidth < 900 ? 2 : 2.5);
     W = r.width; H = r.height;
     [cv, buf, mk].forEach(c => { c.width = Math.round(W * dpr); c.height = Math.round(H * dpr); });
+    [g, bg, mg].forEach(c => { c.imageSmoothingEnabled = true; c.imageSmoothingQuality = "high"; });
     dirty = true;
   }
   new ResizeObserver(size).observe(cv); size();

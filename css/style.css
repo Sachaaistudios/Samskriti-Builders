@@ -35,8 +35,8 @@ h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.02;letter-spacin
 .story__right{grid-column:2;grid-row:1;position:relative;z-index:1}
 .stage{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;justify-content:center;padding:5rem 0 2rem}
 
-.frame{--ar:1.65;position:relative;width:calc(100% + 9vw);margin-left:-9vw;aspect-ratio:var(--ar);overflow:hidden}
-.frame::after{content:"";position:absolute;inset:-1px;z-index:6;pointer-events:none;background:linear-gradient(to right,var(--bg) 0,rgba(15,14,12,.85) 10%,rgba(15,14,12,0) 42%),linear-gradient(to bottom,var(--bg) 0,rgba(15,14,12,0) 24%,rgba(15,14,12,0) 76%,var(--bg) 100%)}
+.frame{--ar:1.5;position:relative;width:calc(100% + 12vw);margin-left:-12vw;aspect-ratio:var(--ar);overflow:hidden}
+.frame::after{content:"";position:absolute;inset:-1px;z-index:6;pointer-events:none;background:linear-gradient(to right,var(--bg) 0,rgba(15,14,12,0) 22%),linear-gradient(to bottom,var(--bg) 0,rgba(15,14,12,0) 9%,rgba(15,14,12,0) 91%,var(--bg) 100%)}
 .frame__stack{position:absolute;inset:0;will-change:transform;transform-origin:60% 70%}
 .layer{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;will-change:transform,mask-image}
 .layer:nth-child(6){object-position:50% 38%}
@@ -153,3 +153,5 @@ h2{font-size:clamp(2.4rem,4.4vw,4.2rem);margin-bottom:1.5rem}
 /* canvas build engine */
 .frame__src{display:none}
 .frame__canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+
+.frame__grain{display:none}
