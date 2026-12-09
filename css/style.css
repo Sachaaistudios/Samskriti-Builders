@@ -149,3 +149,7 @@ h2{font-size:clamp(2.4rem,4.4vw,4.2rem);margin-bottom:1.5rem}
 .blk{min-height:100vh}
 .stats{margin-top:.5rem}.stats+.btn{margin-top:.4rem}
 @media(max-width:900px){.ticks{max-width:none}.blk{min-height:78vh}.blk h2{font-size:2.2rem}}
+
+/* canvas build engine */
+.frame__src{display:none}
+.frame__canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
