@@ -71,7 +71,7 @@
     });
     // slow camera push over the whole journey, and the frame widens for the final reveal
     tl.fromTo(stack, { scale: 1 }, { scale: 1.06, duration: 4, ease: 'none' }, 0);
-    tl.fromTo(frame, { '--ar': 2.1 }, { '--ar': 2.5, duration: .7, ease: 'power2.inOut' }, 3.15);
+    tl.fromTo(frame, { '--ar': 2.1 }, { '--ar': 2.35, duration: .7, ease: 'power2.inOut' }, 3.15);
     tl.fromTo($('#glow'), { opacity: 0 }, { opacity: .7, duration: .8, ease: 'none' }, 3.3);
     // captions
     caps.forEach((c, i) => {
