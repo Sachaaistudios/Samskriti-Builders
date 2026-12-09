@@ -9,6 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/journey.css">
 </head>
 <body>
 
@@ -38,6 +39,7 @@
   </a>
   <nav class="nav__links" id="navLinks">
     <a href="#about">Studio</a>
+    <a href="#journey">Journey</a>
     <a href="#services">Expertise</a>
     <a href="#projects">Projects</a>
     <a href="#process">Process</a>
@@ -91,6 +93,37 @@
       <li><b data-count="98" data-suffix="%">0</b><span>On-time handovers</span></li>
       <li><b data-count="45" data-suffix="+">0</b><span>Skilled professionals</span></li>
     </ul>
+  </div>
+</section>
+
+<!-- CONSTRUCTION JOURNEY -->
+<section class="journey" id="journey" aria-label="The construction journey">
+  <div class="journey__sticky">
+    <div class="journey__text">
+      <p class="eyebrow"><span class="dot"></span> The Construction Journey</p>
+      <div class="jstages">
+        <article class="jstage"><span class="jnum">01</span><h3 class="jlabel">The Beginning</h3><h2 class="jhead">Every great structure begins with a vision.</h2><p class="jdesc">Every great structure begins with a dream. We survey, mark and prepare the land before a single brick is laid.</p></article>
+        <article class="jstage"><span class="jnum">02</span><h3 class="jlabel">Strong Foundation</h3><h2 class="jhead">Building a foundation for generations.</h2><p class="jdesc">Building a base for a lasting future — excavation, footings, reinforcement and a carefully poured plinth.</p></article>
+        <article class="jstage"><span class="jnum">03</span><h3 class="jlabel">Structural Strength</h3><h2 class="jhead">Strength that shapes the future.</h2><p class="jdesc">Bringing form to our vision. Columns, beams and slabs rise to create the frame of the home.</p></article>
+        <article class="jstage"><span class="jnum">04</span><h3 class="jlabel">Taking Shape</h3><h2 class="jhead">Turning architecture into reality.</h2><p class="jdesc">Turning structure into a home — brick walls, openings and frames give the building its character.</p></article>
+        <article class="jstage"><span class="jnum">05</span><h3 class="jlabel">A Vision Realized</h3><h2 class="jhead">A vision built to last.</h2><p class="jdesc">From a dream to a beautiful home — finished, glazed, lit and landscaped.</p></article>
+      </div>
+      <ol class="jprog" id="jprog" aria-hidden="true">
+        <span class="jprog__line"><i id="jprogFill"></i></span>
+        <li><b>01</b><span>Beginning</span></li>
+        <li><b>02</b><span>Foundation</span></li>
+        <li><b>03</b><span>Structure</span></li>
+        <li><b>04</b><span>Shape</span></li>
+        <li><b>05</b><span>Realized</span></li>
+      </ol>
+    </div>
+    <div class="journey__scene" id="jscene">
+      <canvas id="jcanvas"></canvas>
+      <div class="journey__shade"></div>
+      <div class="journey__hud"><span id="jhud">01 / 05</span></div>
+      <div class="journey__cap" id="jcap"><b>Samskriti Builders</b><span>Built with care. Built to last.</span></div>
+      <div class="journey__fallback">Scroll to watch the home being built.</div>
+    </div>
   </div>
 </section>
 
@@ -225,5 +258,9 @@
 </footer>
 
 <script src="js/main.js"></script>
+<script src="js/vendor/three.min.js"></script>
+<script src="js/vendor/gsap.min.js"></script>
+<script src="js/vendor/ScrollTrigger.min.js"></script>
+<script src="js/journey.js"></script>
 </body>
 </html>
