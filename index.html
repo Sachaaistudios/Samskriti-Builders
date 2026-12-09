@@ -226,6 +226,16 @@
       <path d="M140 80H200M140 110H200M140 140H200M140 170H200M140 200H200"/><path d="M240 130H280M240 160H280M240 190H280"/><path d="M170 50V20M170 20L330 20M170 20L130 50M300 20V60"/>
     </svg>
     <p class="end__tag">Samskriti Builders — Built with care. Built to last.</p>
+    <h2 class="end__title">Start your project</h2>
+    <form class="enq" id="enq" novalidate>
+      <label>Name<input name="name" type="text" autocomplete="name" required></label>
+      <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+      <label>Email<input name="email" type="email" autocomplete="email"></label>
+      <label>Project type<select name="type"><option>New home</option><option>Villa / duplex</option><option>Apartment / commercial</option><option>Renovation</option><option>Other</option></select></label>
+      <label class="enq__full">Tell us about your plot and plans<textarea name="msg" rows="3"></textarea></label>
+      <button class="btn enq__btn" type="submit"><span>Send enquiry</span></button>
+      <p class="enq__note" id="enqNote" role="status"></p>
+    </form>
     <ul class="end__contact">
       <li><span>Call</span><a href="tel:+910000000000">+91 00000 00000</a></li>
       <li><span>Email</span><a href="mailto:hello@samskritibuilders.com">hello@samskritibuilders.com</a></li>

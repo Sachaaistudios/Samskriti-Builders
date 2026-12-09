@@ -2,6 +2,10 @@
    Left: one construction step at a time. Right: the same house is *built* as you scroll —
    footings, columns, slabs, bricks and plaster appear piece by piece, with construction dust. */
 (() => {
+  // always open at the top, never restore a previous scroll position (e.g. the enquiry section)
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+  if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+  scrollTo(0, 0);
   gsap.registerPlugin(ScrollTrigger);
   const $ = (s, c = document) => c.querySelector(s);
   const $$ = (s, c = document) => [...c.querySelectorAll(s)];
@@ -196,9 +200,25 @@
   fin.to(paths, { strokeDashoffset: 0, duration: 2.2, stagger: .1, ease: 'power2.out' }, 0)
      .to('.end__big span', { y: 0, duration: 1.6, ease: 'power4.out' }, .5)
      .to('.end__tag', { opacity: 1, duration: 1 }, 1.2)
-     .to('.end__contact', { opacity: 1, duration: 1 }, 1.5)
+     .to('.end__title,.enq', { opacity: 1, duration: 1 }, 1.3)
+     .to('.end__contact', { opacity: 1, duration: 1 }, 1.6)
      .to('.end__row', { opacity: 1, duration: 1 }, 2);
   ScrollTrigger.create({ trigger: '#end', start: 'top 55%', onEnter: () => fin.play(), onLeaveBack: () => fin.reverse() });
+
+  const enq = $('#enq'), note = $('#enqNote');
+  enq.addEventListener('submit', e => {
+    e.preventDefault();
+    const d = Object.fromEntries(new FormData(enq));
+    const bad = [...enq.elements].filter(f => f.required && !f.value.trim());
+    enq.querySelectorAll('.bad').forEach(x => x.classList.remove('bad'));
+    if (bad.length || (d.email && !/^\S+@\S+\.\S+$/.test(d.email))) {
+      bad.forEach(f => f.parentElement.classList.add('bad'));
+      note.textContent = 'Please fill in your name and phone number (and a valid email, if given).'; note.className = 'enq__note err'; return;
+    }
+    const body = ['Name: ' + d.name, 'Phone: ' + d.phone, 'Email: ' + (d.email || '-'), 'Project: ' + d.type, '', d.msg || ''].join('\n');
+    location.href = 'mailto:hello@samskritibuilders.com?subject=' + encodeURIComponent('Enquiry from ' + d.name) + '&body=' + encodeURIComponent(body);
+    note.textContent = 'Thank you, ' + d.name.split(' ')[0] + '. Your email app will open with the enquiry; we will get back to you shortly.'; note.className = 'enq__note ok'; enq.reset();
+  });
 
   $('#yr').textContent = new Date().getFullYear();
   addEventListener('load', () => ScrollTrigger.refresh());

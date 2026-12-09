@@ -155,3 +155,22 @@ h2{font-size:clamp(2.4rem,4.4vw,4.2rem);margin-bottom:1.5rem}
 .frame__canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
 
 .frame__grain{display:none}
+
+/* enquiry */
+.end__top{gap:1.2rem}
+.end__title,.enq{opacity:0}
+.end__title{font-family:var(--serif);font-weight:500;font-size:clamp(2rem,4vw,3.2rem);color:var(--iv);margin-top:.6rem}
+.enq{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem 1.4rem;width:min(720px,100%);text-align:left}
+.enq label{display:flex;flex-direction:column;gap:.45rem;font-size:.62rem;letter-spacing:.22em;text-transform:uppercase;color:var(--brass)}
+.enq__full{grid-column:1/-1}
+.enq input,.enq select,.enq textarea{font:inherit;font-size:.95rem;letter-spacing:0;text-transform:none;color:var(--iv);background:rgba(255,255,255,.04);border:1px solid rgba(239,232,218,.18);padding:.8rem .9rem;border-radius:0;outline:0;transition:border-color .3s}
+.enq select option{background:#111;color:#efe8da}
+.enq textarea{resize:vertical;min-height:84px}
+.enq input:focus,.enq select:focus,.enq textarea:focus{border-color:var(--brass2)}
+.enq .bad input{border-color:#c0614f}
+.enq__btn{grid-column:1/-1;justify-self:start;cursor:pointer}
+.enq__note{grid-column:1/-1;font-size:.85rem;min-height:1.2em;color:#cfc6b4}
+.enq__note.err{color:#e08a77}.enq__note.ok{color:var(--brass2)}
+@media(max-width:700px){.enq{grid-template-columns:1fr}}
+.enq__btn{background:transparent;border:1px solid var(--brass);color:var(--brass2);padding:.95rem 2rem;font:inherit;font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;transition:background .35s,color .35s}
+.enq__btn:hover{background:var(--brass);color:#0f0e0c}
