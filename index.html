@@ -3,264 +3,160 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Samskriti Builders — Building Culture, Brick by Brick</title>
+<title>Samskriti Builders — Every great structure begins with a vision</title>
 <meta name="description" content="Samskriti Builders — premium construction rooted in craft, culture and trust.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
-<link rel="stylesheet" href="css/journey.css">
 </head>
 <body>
 
-<!-- PRELOADER -->
-<div class="loader" id="loader" aria-hidden="true">
-  <svg class="loader__draw" viewBox="0 0 400 260" fill="none" stroke="currentColor" stroke-width="1.5">
-    <path class="ld" d="M20 240H380"/>
-    <path class="ld" d="M60 240V110L120 80V240"/>
-    <path class="ld" d="M120 240V50H220V240"/>
-    <path class="ld" d="M220 240V100H300V240"/>
-    <path class="ld" d="M300 240V140H350V240"/>
-    <path class="ld" d="M140 80H200M140 110H200M140 140H200M140 170H200M140 200H200"/>
-    <path class="ld" d="M240 130H280M240 160H280M240 190H280"/>
-    <path class="ld" d="M170 50V20M170 20L330 20M170 20L130 50M300 20V60"/>
-  </svg>
-  <div class="loader__meta"><span>Samskriti Builders</span><b id="loadNum">000</b></div>
-  <div class="loader__bar"><i id="loadBar"></i></div>
-</div>
-
-<div class="progress" id="progress"></div>
-
-<!-- NAV -->
-<header class="nav" id="nav">
+<header class="top">
   <a href="#top" class="logo" aria-label="Samskriti Builders">
-    <svg viewBox="0 0 40 40" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 36V16L14 10V36M14 36V4H26V36M26 36V14L36 20V36M2 36H38"/></svg>
+    <svg viewBox="0 0 40 40" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 36V16L14 10V36M14 36V4H26V36M26 36V14L36 20V36M2 36H38"/></svg>
     <span>Samskriti<em>Builders</em></span>
   </a>
-  <nav class="nav__links" id="navLinks">
-    <a href="#about">Studio</a>
-    <a href="#journey">Journey</a>
-    <a href="#services">Expertise</a>
-    <a href="#projects">Projects</a>
-    <a href="#process">Process</a>
-    <a href="#contact" class="btn btn--sm magnetic"><span>Start a project</span></a>
-  </nav>
-  <button class="burger" id="burger" aria-label="Menu"><i></i><i></i></button>
+  <a href="#end" class="top__cta">Enquire</a>
 </header>
 
-<main id="top">
+<main class="story" id="top">
 
-<!-- HERO -->
-<section class="hero" id="hero">
-  <div class="hero__img"><img src="assets/images/hero.jpg" alt="Samskriti Builders skyline under construction"></div>
-  <div class="hero__grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
-  <div class="hero__inner">
-    <p class="eyebrow reveal-up"><span class="dot"></span> Construction &amp; Development — Est. in craft</p>
-    <h1 class="hero__title">
-      <span class="line"><span>Building</span></span>
-      <span class="line"><span><em>culture,</em> brick</span></span>
-      <span class="line"><span>by brick.</span></span>
-    </h1>
-    <div class="hero__foot">
-      <p class="reveal-up">Residential, commercial and institutional construction delivered with the discipline of engineers and the soul of artisans.</p>
-      <a href="#projects" class="btn magnetic reveal-up"><span>Explore our work</span><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-    </div>
-  </div>
-  <div class="scrollcue"><i></i><span>Scroll</span></div>
-</section>
-
-<!-- MARQUEE -->
-<div class="marquee" aria-hidden="true">
-  <div class="marquee__track">
-    <span>Residential</span><b>✦</b><span>Commercial</span><b>✦</b><span>Infrastructure</span><b>✦</b><span>Interiors</span><b>✦</b><span>Renovation</span><b>✦</b>
-    <span>Residential</span><b>✦</b><span>Commercial</span><b>✦</b><span>Infrastructure</span><b>✦</b><span>Interiors</span><b>✦</b><span>Renovation</span><b>✦</b>
-  </div>
-</div>
-
-<!-- ABOUT -->
-<section class="about section" id="about">
-  <div class="about__media">
-    <div class="imgreveal"><img src="assets/images/about.jpg" alt="Samskriti Builders craftsmanship" data-parallax="0.08"></div>
-    <div class="about__badge"><b data-count="15" data-suffix="+">0</b><span>Years of<br>building trust</span></div>
-  </div>
-  <div class="about__text">
-    <p class="eyebrow"><span class="dot"></span> The Studio</p>
-    <h2 class="split">We don't just raise structures. We shape the places where life unfolds.</h2>
-    <p class="lead fade">Samskriti means culture — a way of doing things with care, honesty and respect for what endures. Every site we run carries that belief, from the first foundation line to the final handover.</p>
-    <p class="fade">Our in-house engineers, site managers and master craftsmen work as one team, so quality is never outsourced and accountability never diluted.</p>
-    <ul class="stats">
-      <li><b data-count="120" data-suffix="+">0</b><span>Projects delivered</span></li>
-      <li><b data-count="98" data-suffix="%">0</b><span>On-time handovers</span></li>
-      <li><b data-count="45" data-suffix="+">0</b><span>Skilled professionals</span></li>
-    </ul>
-  </div>
-</section>
-
-<!-- CONSTRUCTION JOURNEY -->
-<section class="journey" id="journey" aria-label="The construction journey">
-  <div class="journey__sticky">
-    <div class="journey__text">
-      <p class="eyebrow"><span class="dot"></span> The Construction Journey</p>
-      <div class="jstages">
-        <article class="jstage"><span class="jnum">01</span><h3 class="jlabel">The Beginning</h3><h2 class="jhead">Every great structure begins with a vision.</h2><p class="jdesc">Every great structure begins with a dream. We survey, mark and prepare the land before a single brick is laid.</p></article>
-        <article class="jstage"><span class="jnum">02</span><h3 class="jlabel">Strong Foundation</h3><h2 class="jhead">Building a foundation for generations.</h2><p class="jdesc">Building a base for a lasting future — excavation, footings, reinforcement and a carefully poured plinth.</p></article>
-        <article class="jstage"><span class="jnum">03</span><h3 class="jlabel">Structural Strength</h3><h2 class="jhead">Strength that shapes the future.</h2><p class="jdesc">Bringing form to our vision. Columns, beams and slabs rise to create the frame of the home.</p></article>
-        <article class="jstage"><span class="jnum">04</span><h3 class="jlabel">Taking Shape</h3><h2 class="jhead">Turning architecture into reality.</h2><p class="jdesc">Turning structure into a home — brick walls, openings and frames give the building its character.</p></article>
-        <article class="jstage"><span class="jnum">05</span><h3 class="jlabel">A Vision Realized</h3><h2 class="jhead">A vision built to last.</h2><p class="jdesc">From a dream to a beautiful home — finished, glazed, lit and landscaped.</p></article>
+  <!-- RIGHT: construction animation (sticky) -->
+  <aside class="story__right" aria-label="Construction progress">
+    <div class="stage">
+      <div class="stage__grid" aria-hidden="true"></div>
+      <div class="stage__top">
+        <span class="hud" id="hud">01 — The Beginning</span>
+        <span class="hud hud--r">Samskriti Builders</span>
       </div>
-      <ol class="jprog" id="jprog" aria-hidden="true">
-        <span class="jprog__line"><i id="jprogFill"></i></span>
-        <li><b>01</b><span>Beginning</span></li>
-        <li><b>02</b><span>Foundation</span></li>
-        <li><b>03</b><span>Structure</span></li>
-        <li><b>04</b><span>Shape</span></li>
-        <li><b>05</b><span>Realized</span></li>
-      </ol>
+
+      <div class="frame" id="frame">
+        <div class="frame__stack" id="stack"></div>
+        <canvas class="frame__dust" id="dust"></canvas>
+        <div class="frame__glow" id="glow"></div>
+        <div class="frame__grain"></div>
+        <div class="frame__vig"></div>
+        <div class="frame__ticks" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      </div>
+
+      <div class="stage__bottom">
+        <div class="caps" id="caps">
+          <p class="cap">Every great structure<br>begins with a dream.</p>
+          <p class="cap">Building a base<br>for a lasting future.</p>
+          <p class="cap">Bringing form<br>to our vision.</p>
+          <p class="cap">Turning structure<br>into a home.</p>
+          <p class="cap">From a dream<br>to a beautiful home.</p>
+        </div>
+        <ol class="rail" id="rail" aria-hidden="true">
+          <span class="rail__line"><i id="railFill"></i></span>
+          <li><b>01</b><span>Beginning</span></li>
+          <li><b>02</b><span>Foundation</span></li>
+          <li><b>03</b><span>Structure</span></li>
+          <li><b>04</b><span>Shape</span></li>
+          <li><b>05</b><span>Realized</span></li>
+        </ol>
+      </div>
     </div>
-    <div class="journey__scene" id="jscene">
-      <canvas id="jcanvas"></canvas>
-      <div class="journey__shade"></div>
-      <div class="journey__hud"><span id="jhud">01 / 05</span></div>
-      <div class="journey__cap" id="jcap"><b>Samskriti Builders</b><span>Built with care. Built to last.</span></div>
-      <div class="journey__fallback">Scroll to watch the home being built.</div>
-    </div>
-  </div>
-</section>
+  </aside>
 
-<!-- SERVICES -->
-<section class="services section" id="services">
-  <div class="section__head">
-    <p class="eyebrow"><span class="dot"></span> Expertise</p>
-    <h2 class="split">Everything a great building needs, under one roof.</h2>
-  </div>
-  <div class="services__wrap">
-    <ul class="svc" id="svcList">
-      <li class="svc__item is-open" data-img="assets/images/project-1.jpg">
-        <button class="svc__row"><span class="n">01</span><h3>Residential Construction</h3><i class="plus"></i></button>
-        <div class="svc__body"><p>Villas, apartments and gated communities engineered for comfort, light and longevity — built to the specification you imagined.</p></div>
-      </li>
-      <li class="svc__item" data-img="assets/images/project-2.jpg">
-        <button class="svc__row"><span class="n">02</span><h3>Commercial &amp; Retail</h3><i class="plus"></i></button>
-        <div class="svc__body"><p>Offices, showrooms and mixed-use developments designed around footfall, flexibility and brand presence.</p></div>
-      </li>
-      <li class="svc__item" data-img="assets/images/project-3.jpg">
-        <button class="svc__row"><span class="n">03</span><h3>Infrastructure &amp; Civil</h3><i class="plus"></i></button>
-        <div class="svc__body"><p>Foundations, structural frames, roads and utilities executed with rigorous quality control and safety first.</p></div>
-      </li>
-      <li class="svc__item" data-img="assets/images/project-4.jpg">
-        <button class="svc__row"><span class="n">04</span><h3>Interiors &amp; Renovation</h3><i class="plus"></i></button>
-        <div class="svc__body"><p>Thoughtful interior fit-outs and renovations that give existing spaces a refined, modern second life.</p></div>
-      </li>
-      <li class="svc__item" data-img="assets/images/about.jpg">
-        <button class="svc__row"><span class="n">05</span><h3>Design-Build &amp; Consulting</h3><i class="plus"></i></button>
-        <div class="svc__body"><p>Planning, approvals, costing and project management — one accountable partner from concept to keys.</p></div>
-      </li>
-    </ul>
-    <div class="svc__preview"><img id="svcImg" src="assets/images/project-1.jpg" alt=""></div>
-  </div>
-</section>
+  <!-- LEFT: details, revealed one by one -->
+  <div class="story__left">
 
-<!-- PROJECTS: pinned horizontal scroll -->
-<section class="projects" id="projects">
-  <div class="projects__pin" id="projPin">
-    <div class="projects__head">
-      <p class="eyebrow"><span class="dot"></span> Selected Work</p>
-      <h2>Spaces we've<br><em>brought to life</em></h2>
-      <div class="projects__count"><b id="projNum">01</b><span>/ 04</span></div>
-    </div>
-    <div class="projects__track" id="projTrack">
-      <article class="card">
-        <div class="card__img"><img src="assets/images/project-1.jpg" alt="Project one"></div>
-        <div class="card__meta"><span>01 — Residential</span><h3>The Courtyard Residences</h3><p>48 homes · 2024</p></div>
-      </article>
-      <article class="card card--tall">
-        <div class="card__img"><img src="assets/images/project-2.jpg" alt="Project two"></div>
-        <div class="card__meta"><span>02 — Commercial</span><h3>Aurum Business Centre</h3><p>6 floors · 2023</p></div>
-      </article>
-      <article class="card">
-        <div class="card__img"><img src="assets/images/project-3.jpg" alt="Project three"></div>
-        <div class="card__meta"><span>03 — Infrastructure</span><h3>Riverside Skyline Tower</h3><p>22 storeys · 2025</p></div>
-      </article>
-      <article class="card card--tall">
-        <div class="card__img"><img src="assets/images/project-4.jpg" alt="Project four"></div>
-        <div class="card__meta"><span>04 — Interiors</span><h3>Heritage Home Restoration</h3><p>Renovation · 2022</p></div>
-      </article>
-      <div class="card card--end"><p>Have a site<br>in mind?</p><a href="#contact" class="btn btn--light magnetic"><span>Let's talk</span></a></div>
-    </div>
-  </div>
-</section>
+    <section class="blk" id="s1">
+      <div class="blk__in">
+        <p class="eyebrow rv"><span class="dot"></span> 01 — The Beginning</p>
+        <h1 class="rv">Every great structure begins with a <em>vision.</em></h1>
+        <p class="lead rv">Samskriti Builders turns land into legacy — residential, commercial and institutional construction delivered with the discipline of engineers and the soul of artisans.</p>
+        <ul class="chips rv"><li>Residential</li><li>Commercial</li><li>Infrastructure</li><li>Interiors</li></ul>
+        <div class="hint rv"><i></i><span>Scroll to begin building</span></div>
+      </div>
+    </section>
 
-<!-- PROCESS -->
-<section class="process section" id="process">
-  <div class="process__side">
-    <p class="eyebrow"><span class="dot"></span> How we build</p>
-    <h2 class="split">A process as solid as the foundations we lay.</h2>
-    <p class="fade">Clarity at every stage — fixed timelines, transparent costs and weekly site reporting.</p>
-  </div>
-  <ol class="steps" id="steps">
-    <span class="steps__line"><i id="stepsFill"></i></span>
-    <li class="step"><b>01</b><div><h3>Discovery &amp; Vision</h3><p>We listen, survey the site and translate your vision into a clear brief and budget.</p></div></li>
-    <li class="step"><b>02</b><div><h3>Design &amp; Approvals</h3><p>Architectural and structural drawings, material selection and all statutory permissions.</p></div></li>
-    <li class="step"><b>03</b><div><h3>Construction</h3><p>Disciplined execution with in-house crews, quality checkpoints and weekly progress updates.</p></div></li>
-    <li class="step"><b>04</b><div><h3>Handover &amp; Care</h3><p>Rigorous inspection, snag-free handover and long-term support after you move in.</p></div></li>
-  </ol>
-</section>
+    <section class="blk" id="s2">
+      <div class="blk__in">
+        <p class="eyebrow rv"><span class="dot"></span> 02 — Strong Foundation</p>
+        <h2 class="rv">Building a foundation for <em>generations.</em></h2>
+        <p class="lead rv">Samskriti means culture — a way of doing things with care, honesty and respect for what endures. Every site we run carries that belief, from the first footing to the final handover.</p>
+        <ul class="stats rv">
+          <li><b data-count="15" data-suffix="+">0</b><span>Years of experience</span></li>
+          <li><b data-count="120" data-suffix="+">0</b><span>Projects delivered</span></li>
+          <li><b data-count="98" data-suffix="%">0</b><span>On-time handovers</span></li>
+          <li><b data-count="45" data-suffix="+">0</b><span>Skilled professionals</span></li>
+        </ul>
+        <ul class="vals">
+          <li class="rv"><b>Integrity</b><span>Honest quotes, honest timelines, honest conversations.</span></li>
+          <li class="rv"><b>Craftsmanship</b><span>Detail-obsessed finishing that outlasts trends.</span></li>
+          <li class="rv"><b>Safety</b><span>Every worker home safe, every site compliant.</span></li>
+        </ul>
+      </div>
+    </section>
 
-<!-- VALUES -->
-<section class="values">
-  <div class="values__grid">
-    <div class="val"><span>I</span><h3>Integrity</h3><p>Honest quotes, honest timelines, honest conversations.</p></div>
-    <div class="val"><span>II</span><h3>Craftsmanship</h3><p>Detail-obsessed finishing that outlasts trends.</p></div>
-    <div class="val"><span>III</span><h3>Safety</h3><p>Every worker home safe, every site compliant.</p></div>
-    <div class="val"><span>IV</span><h3>Sustainability</h3><p>Responsible materials and lower-waste methods.</p></div>
-  </div>
-</section>
+    <section class="blk" id="s3">
+      <div class="blk__in">
+        <p class="eyebrow rv"><span class="dot"></span> 03 — Structural Strength</p>
+        <h2 class="rv">Strength that shapes the <em>future.</em></h2>
+        <p class="lead rv">Everything a great building needs, under one roof — planned, engineered and built by one accountable team.</p>
+        <ol class="svc">
+          <li class="rv"><b>01</b><div><h3>Residential Construction</h3><p>Villas, apartments and gated communities built for comfort, light and longevity.</p></div></li>
+          <li class="rv"><b>02</b><div><h3>Commercial &amp; Retail</h3><p>Offices, showrooms and mixed-use developments designed around people and brand.</p></div></li>
+          <li class="rv"><b>03</b><div><h3>Infrastructure &amp; Civil</h3><p>Foundations, structural frames and utilities with rigorous quality control.</p></div></li>
+          <li class="rv"><b>04</b><div><h3>Interiors &amp; Renovation</h3><p>Refined fit-outs and renovations that give spaces a modern second life.</p></div></li>
+          <li class="rv"><b>05</b><div><h3>Design-Build &amp; Consulting</h3><p>Planning, approvals, costing and project management from concept to keys.</p></div></li>
+        </ol>
+      </div>
+    </section>
 
-<!-- TESTIMONIAL -->
-<section class="quote section">
-  <svg class="quote__mark" viewBox="0 0 60 48" fill="currentColor"><path d="M0 48V28C0 12 9 2 24 0l2 7C17 9 13 14 13 22h13v26H0zm34 0V28C34 12 43 2 58 0l2 7c-9 2-13 7-13 15h13v26H34z"/></svg>
-  <blockquote class="split">They treated our home like their own. Every promise was kept, and the finish is beyond what we imagined.</blockquote>
-  <p class="quote__by"><b>— Client Name</b> · Homeowner <small>(placeholder testimonial)</small></p>
-</section>
+    <section class="blk" id="s4">
+      <div class="blk__in">
+        <p class="eyebrow rv"><span class="dot"></span> 04 — Taking Shape</p>
+        <h2 class="rv">Turning architecture into <em>reality.</em></h2>
+        <p class="lead rv">A process as solid as the foundations we lay — fixed timelines, transparent costs and weekly site reporting.</p>
+        <ol class="steps">
+          <li class="rv"><b>I</b><div><h3>Discovery &amp; Vision</h3><p>We listen, survey the site and turn your vision into a clear brief and budget.</p></div></li>
+          <li class="rv"><b>II</b><div><h3>Design &amp; Approvals</h3><p>Architectural and structural drawings, materials and all statutory permissions.</p></div></li>
+          <li class="rv"><b>III</b><div><h3>Construction</h3><p>In-house crews, quality checkpoints and weekly progress updates.</p></div></li>
+          <li class="rv"><b>IV</b><div><h3>Handover &amp; Care</h3><p>Snag-free handover and long-term support after you move in.</p></div></li>
+        </ol>
+      </div>
+    </section>
 
-<!-- CTA / CONTACT -->
-<section class="contact" id="contact">
-  <div class="contact__bg"><img src="assets/images/cta.jpg" alt="" data-parallax="0.1"></div>
-  <div class="contact__inner">
-    <div class="contact__text">
-      <p class="eyebrow"><span class="dot"></span> Let's build</p>
-      <h2 class="split">Your next landmark starts with a conversation.</h2>
-      <ul class="contact__list">
-        <li><span>Call</span><a href="tel:+910000000000">+91 00000 00000</a></li>
-        <li><span>Email</span><a href="mailto:hello@samskritibuilders.com">hello@samskritibuilders.com</a></li>
-        <li><span>Studio</span>Your office address, City</li>
-      </ul>
-    </div>
-    <form class="form" id="form">
-      <label><input type="text" required placeholder=" "><span>Your name</span></label>
-      <label><input type="email" required placeholder=" "><span>Email address</span></label>
-      <label><input type="tel" placeholder=" "><span>Phone</span></label>
-      <label class="sel"><select><option>Residential</option><option>Commercial</option><option>Infrastructure</option><option>Interiors &amp; Renovation</option></select><span class="fixed">Project type</span></label>
-      <label><textarea rows="3" placeholder=" "></textarea><span>Tell us about your project</span></label>
-      <button class="btn btn--gold magnetic" type="submit"><span id="formBtn">Send enquiry</span></button>
-    </form>
+    <section class="blk" id="s5">
+      <div class="blk__in">
+        <p class="eyebrow rv"><span class="dot"></span> 05 — A Vision Realized</p>
+        <h2 class="rv">A vision built to <em>last.</em></h2>
+        <p class="lead rv">From a dream to a beautiful home. A few of the places we have had the privilege to build.</p>
+        <ul class="works">
+          <li class="rv"><span>2025</span><h3>Riverside Skyline Tower</h3><em>22 storeys · Infrastructure</em></li>
+          <li class="rv"><span>2024</span><h3>The Courtyard Residences</h3><em>48 homes · Residential</em></li>
+          <li class="rv"><span>2023</span><h3>Aurum Business Centre</h3><em>6 floors · Commercial</em></li>
+          <li class="rv"><span>2022</span><h3>Heritage Home Restoration</h3><em>Renovation · Interiors</em></li>
+        </ul>
+        <blockquote class="quote rv">“They treated our home like their own. Every promise was kept, and the finish is beyond what we imagined.”<cite>— Client name, Homeowner <small>(placeholder)</small></cite></blockquote>
+        <a href="#end" class="btn rv"><span>Start your project</span><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </section>
   </div>
-</section>
 </main>
 
-<footer class="footer">
-  <div class="footer__big" aria-hidden="true">Samskriti</div>
-  <div class="footer__row">
-    <p>© <span id="yr"></span> Samskriti Builders. All rights reserved.</p>
-    <nav><a href="#about">Studio</a><a href="#services">Expertise</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
-    <a href="#top" class="totop">Back to top ↑</a>
-  </div>
-</footer>
+<!-- FINALE: black screen with the Samskriti name -->
+<section class="end" id="end">
+  <svg class="end__draw" viewBox="0 0 400 260" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+    <path d="M20 240H380"/><path d="M60 240V110L120 80V240"/><path d="M120 240V50H220V240"/><path d="M220 240V100H300V240"/><path d="M300 240V140H350V240"/>
+    <path d="M140 80H200M140 110H200M140 140H200M140 170H200M140 200H200"/><path d="M240 130H280M240 160H280M240 190H280"/><path d="M170 50V20M170 20L330 20M170 20L130 50M300 20V60"/>
+  </svg>
+  <h2 class="end__name"><span>Samskriti</span></h2>
+  <p class="end__tag">Builders — Built with care. Built to last.</p>
+  <ul class="end__contact">
+    <li><span>Call</span><a href="tel:+910000000000">+91 00000 00000</a></li>
+    <li><span>Email</span><a href="mailto:hello@samskritibuilders.com">hello@samskritibuilders.com</a></li>
+    <li><span>Studio</span>Your office address, City</li>
+  </ul>
+  <p class="end__copy">© <span id="yr"></span> Samskriti Builders. All rights reserved.</p>
+</section>
 
-<script src="js/main.js"></script>
-<script src="js/vendor/three.min.js"></script>
 <script src="js/vendor/gsap.min.js"></script>
 <script src="js/vendor/ScrollTrigger.min.js"></script>
-<script src="js/journey.js"></script>
+<script src="js/story.js"></script>
 </body>
 </html>
