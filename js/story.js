@@ -102,10 +102,10 @@
   const paths = $$('.end__draw path'); paths.forEach(p => p.style.setProperty('--l', Math.ceil(p.getTotalLength()) + 2));
   const fin = gsap.timeline({ paused: true });
   fin.to(paths, { strokeDashoffset: 0, duration: 2.2, stagger: .1, ease: 'power2.out' }, 0)
-     .to('.end__name span', { y: 0, duration: 1.4, ease: 'power4.out' }, .6)
-     .to('.end__tag', { opacity: 1, duration: 1 }, 1.4)
-     .to('.end__contact', { opacity: 1, duration: 1 }, 1.8)
-     .to('.end__copy', { opacity: 1, duration: 1 }, 2.2);
+     .to('.end__big span', { y: 0, duration: 1.6, ease: 'power4.out' }, .5)
+     .to('.end__tag', { opacity: 1, duration: 1 }, 1.2)
+     .to('.end__contact', { opacity: 1, duration: 1 }, 1.5)
+     .to('.end__row', { opacity: 1, duration: 1 }, 2);
   ScrollTrigger.create({ trigger: '#end', start: 'top 55%', onEnter: () => fin.play(), onLeaveBack: () => fin.reverse() });
 
   ScrollTrigger.create({ trigger: '#end', start: 'top 70px', end: 'bottom bottom', onToggle: s => document.body.classList.toggle('dark-end', s.isActive) });
